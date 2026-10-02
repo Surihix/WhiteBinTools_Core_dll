@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <Authors></Authors>
+    <Product>WhiteBinTools_Core</Product>
+    <PackageId>WhiteBinTools_Core</PackageId>
+    <AssemblyName>WhiteBinTools_Core</AssemblyName>
+    <AssemblyVersion>1.0.0.8</AssemblyVersion>
+    <FileVersion>1.0.0.8</FileVersion>
+    <Version>1.0.0</Version>
+    <Copyright>Copyright © Surihix 2024</Copyright>
+    <Company></Company>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="WhiteBinTools_Core\Crypto\" />
+    <Folder Include="WhiteBinTools_Core\Filelist\" />
+  </ItemGroup>
+
+</Project>
