@@ -22,7 +22,9 @@ namespace WhiteBinTools_Core.Unpack
 
             if (Directory.Exists(unpackDir))
             {
-                WhiteBinToolsLogger.WriteLog("Detected previous unpack. deleting....\n");
+                WhiteBinToolsLogger.WriteLog("Detected previous unpack. deleting....");
+                WhiteBinToolsLogger.WriteLog("");
+
                 SharedFunctions.IfDirExistsDel(unpackDir);
             }
 

@@ -75,7 +75,8 @@ namespace WhiteBinTools_Core.Repack
             }
 
             WhiteBinToolsLogger.WriteLog("TotalChunks: " + filelistHeader.ChunkCount);
-            WhiteBinToolsLogger.WriteLog("No of files: " + filelistHeader.FileCount + "\n");
+            WhiteBinToolsLogger.WriteLog("No of files: " + filelistHeader.FileCount);
+            WhiteBinToolsLogger.WriteLog("");
 
             var newFilelistFileName = Path.GetFileName(extractedFilelistDir);
 

@@ -92,7 +92,8 @@ namespace WhiteBinTools_Core.Filelist
                         }
                     }
 
-                    WhiteBinToolsLogger.WriteLog("Finished decrypting filelist file\n");
+                    WhiteBinToolsLogger.WriteLog("Finished decrypting filelist file");
+                    WhiteBinToolsLogger.WriteLog("");
 
                     hasDecrypted = true;
                     filelistFile = cryptFilelist;
